@@ -1,0 +1,570 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 7.36662, 2.2601, 2.99849, },
+			bbMin = { -3.6049, -2.2601, -2.38435, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 10.5612, 2.19139, 10.001, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/rumpf_lod0.msh",
+							name = "rumpf",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/rad_lod0.msh",
+							name = "rad_rechts",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.7551, -0.76278, 0.57512, 1, },
+						},
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/rad_lod0.msh",
+							name = "rad_links",
+							transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1.7551, 0.76278, 0.57512, 1, },
+						},
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/hinterraeder_lod0.msh",
+							name = "hinterachse",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.5575, 0, 0.57512, 1, },
+						},
+						{ 
+							materials = { "mat/fenster.mtl", },
+							mesh = "msh/glas_lod0.msh",
+							name = "fenster",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/glas_licht.mtl", },
+							mesh = "msh/glas_licht_lod0.msh",
+							name = "fenster",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/ladung.mtl", },
+							mesh = "msh/stangen_lod0.msh",
+							name = "plane",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/truck_lights.mtl", },
+							mesh = "msh/licht_lod0.msh",
+							name = "universal_headlights",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/truck_lights.mtl", },
+							mesh = "msh/licht_hinten_lod0.msh",
+							name = "fenster",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							animations = { 
+								brake_lights_off = { 
+									interpolation = "NEAREST",
+									params = { 
+										id = "::/vehicle/shared/ani/brake_lights_off.ani",
+									},
+									type = "FILE_REF",
+								},
+								brake_lights_on = { 
+									interpolation = "NEAREST",
+									params = { 
+										id = "::/vehicle/shared/ani/brake_lights_on.ani",
+									},
+									type = "FILE_REF",
+								},
+							},
+							materials = { "::/vehicle/truck/emissive/truck_brake_lights.mtl", },
+							mesh = "msh/licht_bremse_lod0.msh",
+							name = "fenster",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 100,
+			},
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/rumpf_lod1.msh",
+							name = "rumpf",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/rad_lod1.msh",
+							name = "rad_rechts",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.7551, -0.76278, 0.57512, 1, },
+						},
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/rad_lod1.msh",
+							name = "rad_links",
+							transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1.7551, 0.76278, 0.57512, 1, },
+						},
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/hinterraeder_lod1.msh",
+							name = "hinterachse",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.5575, 0, 0.57512, 1, },
+						},
+						{ 
+							materials = { "mat/fenster.mtl", },
+							mesh = "msh/glas_lod1.msh",
+							name = "fenster",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/ladung.mtl", },
+							mesh = "msh/stangen_lod1.msh",
+							name = "plane",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/truck_lights.mtl", },
+							mesh = "msh/licht_lod0.msh",
+							name = "universal_headlights",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 100,
+				visibleTo = 250,
+			},
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/rumpf_lod2.msh",
+							name = "rumpf",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/rad_lod2.msh",
+							name = "rad_rechts",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.7551, -0.76278, 0.57512, 1, },
+						},
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/rad_lod2.msh",
+							name = "rad_links",
+							transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1.7551, 0.76278, 0.57512, 1, },
+						},
+						{ 
+							materials = { "mat/rumpf.mtl", },
+							mesh = "msh/hinterraeder_lod2.msh",
+							name = "hinterachse",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.5575, 0, 0.57512, 1, },
+						},
+						{ 
+							materials = { "mat/ladung.mtl", },
+							mesh = "msh/stangen_lod2.msh",
+							name = "plane",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 250,
+				visibleTo = 800,
+			},
+		},
+		metadata = { 
+			availability = { 
+				yearFrom = 1927,
+				yearTo = 1950,
+			},
+			cost = { 
+				price = -1,
+			},
+			description = { 
+				description = _("magirus_desc"),
+				name = _("magirus_stangen_name"),
+			},
+			emissions = { 
+				noise = { 
+					idle = -1,
+					power = -1,
+					speed = -1,
+				},
+				pollution = { 
+					idle = -1,
+					power = -1,
+					speed = -1,
+				},
+			},
+			extent = { 
+				bbMax = { 2.67194, 1.00678, 2.99849, },
+				bbMin = { -3.6049, -1.00678, -0.0143881, },
+			},
+			landVehicle = { 
+				engines = {
+					{ 
+						power = 40,
+						tractiveEffort = 9,
+						type = "DIESEL",
+					},
+				},
+				topSpeed = 18.0556,
+				weightEmpty = 2100,
+				weightMaxPayload = 0,
+			},
+			lightSourceList = { 
+				lights = {
+					{ 
+						angleMin = 1,
+						color = { 1, 0.926131, 0.580392, },
+						invertMask = true,
+						lightId = "",
+						mask = 0,
+						meshId = "universal_headlights",
+						mode = "LIGHT",
+						radius = 5,
+						strength = 2,
+						transf = { 0.385, 0, -0.193, 0, 0, 1, 0, 0, 0.173, 0, 0.985, 0, 2.4, 0.55, 1.25, 1, },
+						type = "SPOT",
+						visibleFrom = -1,
+						visibleTo = -1,
+					},
+					{ 
+						angleMin = 1,
+						color = { 1, 0.926131, 0.580392, },
+						invertMask = true,
+						lightId = "",
+						mask = 0,
+						meshId = "universal_headlights",
+						mode = "LIGHT",
+						radius = 5,
+						strength = 2,
+						transf = { 0.385, 0, -0.193, 0, 0, 1, 0, 0, 0.173, 0, 0.985, 0, 2.4, -0.55, 1.25, 1, },
+						type = "SPOT",
+						visibleFrom = -1,
+						visibleTo = -1,
+					},
+				},
+			},
+			loadIndicator = { 
+				configs = { 
+					bay_0 = { 
+						cargoBay = { 
+							bbMax = { -0.216364, 0.827856, 2.5, },
+							bbMin = { -3.3634, -0.827856, 1.0576, },
+							cargoFormats = { "SMALL", },
+							childId = "rumpf",
+							gridSize = { 4, 2, },
+							sizePolicy = "BEST_FIT",
+							type = "DISCRETE",
+						},
+					},
+					bay_1 = { 
+						cargoBay = { 
+							bbMax = { -0.216364, 0.827856, 2.5, },
+							bbMin = { -3.3634, -0.827856, 1.0576, },
+							cargoFormats = { "SMALL", },
+							childId = "rumpf",
+							gridSize = { 4, 2, },
+							sizePolicy = "BEST_FIT",
+							type = "DISCRETE",
+						},
+					},
+					bay_2 = { 
+						cargoBay = { 
+							bbMax = { -0.216364, 0.827856, 2.5, },
+							bbMin = { -3.3634, -0.827856, 1.0576, },
+							cargoFormats = { "SMALL", },
+							childId = "rumpf",
+							gridSize = { 4, 2, },
+							sizePolicy = "BEST_FIT",
+							type = "DISCRETE",
+						},
+					},
+					bay_3 = { 
+						cargoBay = { 
+							bbMax = { -0.216364, 0.827856, 2.5, },
+							bbMin = { -3.3634, -0.827856, 1.0576, },
+							cargoFormats = { "SMALL", },
+							childId = "rumpf",
+							gridSize = { 4, 2, },
+							sizePolicy = "BEST_FIT",
+							type = "DISCRETE",
+						},
+					},
+					bay_4 = { 
+						cargoBay = { 
+							bbMax = { -0.216364, 0.827856, 2.5, },
+							bbMin = { -3.3634, -0.827856, 1.0576, },
+							cargoFormats = { "SMALL", },
+							childId = "rumpf",
+							gridSize = { 4, 2, },
+							sizePolicy = "BEST_FIT",
+							type = "DISCRETE",
+						},
+					},
+					bay_5 = { 
+						cargoBay = { 
+							bbMax = { -0.216364, 0.827856, 2.5, },
+							bbMin = { -3.3634, -0.827856, 1.0576, },
+							cargoFormats = { "SMALL", },
+							childId = "rumpf",
+							gridSize = { 4, 2, },
+							sizePolicy = "BEST_FIT",
+							type = "DISCRETE",
+						},
+					},
+					bay_6 = { 
+						cargoBay = { 
+							bbMax = { -0.216364, 0.827856, 2.5, },
+							bbMin = { -3.3634, -0.827856, 1.0576, },
+							cargoFormats = { "SMALL", },
+							childId = "rumpf",
+							gridSize = { 4, 2, },
+							sizePolicy = "BEST_FIT",
+							type = "DISCRETE",
+						},
+					},
+				},
+				slots = { },
+			},
+			maintenance = { 
+				lifespan = 21915,
+				runningCosts = -1,
+			},
+			particleSystem = { 
+				emitters = {
+					{ 
+						alphaOverLifeTime = { 
+							curve = {
+								{ 
+									easing = "Linear",
+									time = 0,
+									value = 0.5,
+								},
+								{ 
+									easing = "Linear",
+									time = 1,
+									value = 0,
+								},
+							},
+						},
+						child = "rumpf",
+						colorOverLifeTime = { 
+							curve = {
+								{ 
+									easing = "Linear",
+									time = 1,
+									value = { 0.13, 0.13, 0.13, },
+								},
+							},
+						},
+						frequency = { 
+							value = 40,
+						},
+						lifeTime = { 
+							randomMinMax = { 
+								max = 1,
+								min = 0.5,
+							},
+						},
+						particleId = "",
+						position = { -1.875, 0.97, 0.51, },
+						shape = { 
+							point = { 
+								maxDir = 0.8,
+							},
+						},
+						sizeOverLifeTime = { 
+							curve = {
+								{ 
+									easing = "Linear",
+									time = 0,
+									value = { 
+										value = 0.05,
+									},
+								},
+								{ 
+									easing = "EaseOutSqrt",
+									time = 4,
+									value = { 
+										value = 0.9,
+									},
+								},
+							},
+						},
+						velocity = { 
+							value = { -3.19, 2.82, 0, },
+						},
+						velocityByDirection = { 
+							value = 0,
+						},
+					},
+				},
+			},
+			roadVehicle = { 
+				config = { 
+					axles = { "hinterachse", },
+					fakeBogies = { },
+					steeringParts = { },
+					wheels = { "rad_rechts", "rad_links", },
+				},
+			},
+			seatProvider = { 
+				crewModels = { },
+				drivingLicense = "TRUCK",
+				seats = {
+					{ 
+						animation = "driving_upright",
+						crew = true,
+						group = "rumpf",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.35, -0.35, 1.1, 1, },
+					},
+				},
+			},
+			soundConfig = { 
+				soundSet = { 
+					name = "::/vehicle/truck/shared/sound/truck_old.snd",
+				},
+			},
+			transformatorConfig = { 
+				skipFromLod = 2,
+				transformator = { 
+					name = "::/vehicle/shared/default_road.trf",
+				},
+			},
+			transportVehicle = { 
+				carrier = "ROAD",
+				compartments = {
+					{ 
+						loadConfigs = {
+							{ 
+								cargoEntry = { 
+									capacity = 40,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/goods/goods.cargo", },
+									},
+									loadIndicator = "bay_0",
+									seats = { },
+								},
+								toHide = { },
+							},
+							{ 
+								cargoEntry = { 
+									capacity = 40,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/machines/machines.cargo", },
+									},
+									loadIndicator = "bay_1",
+									seats = { },
+								},
+								toHide = { },
+							},
+							{ 
+								cargoEntry = { 
+									capacity = 40,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/tools/tools.cargo", },
+									},
+									loadIndicator = "bay_2",
+									seats = { },
+								},
+								toHide = { },
+							},
+							{ 
+								cargoEntry = { 
+									capacity = 40,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/food/food.cargo", },
+									},
+									loadIndicator = "bay_3",
+									seats = { },
+								},
+								toHide = { },
+							},
+							{ 
+								cargoEntry = { 
+									capacity = 40,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/plastic/plastic.cargo", },
+									},
+									loadIndicator = "bay_4",
+									seats = { },
+								},
+								toHide = { },
+							},
+							{ 
+								cargoEntry = { 
+									capacity = 40,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/construction_materials/construction_materials.cargo", },
+									},
+									loadIndicator = "bay_5",
+									seats = { },
+								},
+								toHide = { },
+							},
+							{ 
+								cargoEntry = { 
+									capacity = 40,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/planks/planks.cargo", },
+									},
+									loadIndicator = "bay_6",
+									seats = { },
+								},
+								toHide = { },
+							},
+						},
+					},
+				},
+				engineTransportModes = { "TRUCK", },
+				filterTags = { "default", },
+				groupFileName = "menu_magirus1927.mdl",
+				loadSpeed = 3,
+				transportModes = { "TRUCK", },
+			},
+		},
+		version = 2,
+	}
+end

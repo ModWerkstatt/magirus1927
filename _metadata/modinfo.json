@@ -1,0 +1,22 @@
+{
+    "name": "Magirus of 1927",
+    "summary": "An early universal truck.",
+    "description": "Magirus truck from 1927, available as a flatbed, tarpaulin or tank.",
+    "localization" : {
+        "de": {
+            "name": "Magirus Bj. 1927",
+            "summary": "Ein früher universeller LKW.",
+            "description": "Magirus LKW aus dem Baujahr 1927, verfügbar als Pritsche, Plane oder Tank."
+        }
+    },
+    "authors": [
+        {
+            "name": "ModWerkstatt",
+            "role": "CREATOR"
+        }
+    ],
+    "tags": [
+        "Truck"
+    ],
+    "url": "https://modwerkstatt.com/downloads/tpf3/magirus-1927"
+}
