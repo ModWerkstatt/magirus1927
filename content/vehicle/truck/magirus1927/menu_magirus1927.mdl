@@ -39,7 +39,7 @@ return {
 			price = 0,
 		},
 		description = {
-			name = _("menu_mb_ng"),
+			name = _("menu_magirus"),
 		},
 		emissions = {
 			noise = {
